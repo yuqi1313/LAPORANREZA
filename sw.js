@@ -1,4 +1,4 @@
-const CACHE='lapbul-pptk-v1';
+const CACHE='lapbul-pptk-v2';
 const ASSETS=['./','./index.html','./lapbul-pptk.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./apple-touch-icon.png'];
 
 self.addEventListener('install',e=>{
